@@ -1,0 +1,13 @@
+﻿ID,Question,Answer,Category
+Q01,Do you require MFA for administrator accounts?,,Access control
+Q02,How often do you review production access permissions?,,Access control
+Q03,How do you encrypt customer data at rest?,,Encryption
+Q04,Which TLS versions do you support for public API connections?,,Encryption
+Q05,How long do you retain database backups?,,Data retention
+Q06,Who approves changes to production code?,,Change control
+Q07,Does your application support SAML single sign-on?,,Access control
+Q08,How often are backup restores tested?,,Recovery
+Q09,How do you notify customers about new subprocessors?,,Vendor oversight
+Q10,Do employees receive annual security awareness training?,,Training
+Q11,Do you retain audit logs for at least 365 days?,,Data retention
+Q12,Which laboratory certifies the tamper resistance of your hardware tokens?,,Physical security
