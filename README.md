@@ -6,7 +6,11 @@ A customer asks whether you keep audit logs for **365 days**. A previous answer 
 
 Use this sample to practice answering a vendor security questionnaire in Excel or to test a matching tool. It includes 12 customer questions and 35 reusable answer examples. All answers, owners and review dates are fictional. Replace the examples with your own verified information before preparing a customer response.
 
-## Download the files
+## Start with your own data
+
+Download the [blank Excel questionnaire](./blank/questionnaire-blank.xlsx) and [blank answer library](./blank/library-blank.xlsx). Both already have column headers. Start on row 2 and follow the [pre-submission checklist](./review-checklist.md) to assign owners and verify scope.
+
+## Practice files
 
 | File | Excel | CSV |
 | --- | --- | --- |
@@ -39,4 +43,4 @@ The free web tool processes files in your browser. For a self-hosted copy, [view
 
 Keep one question per row and leave the first row for headers. Give each answer an owner who can confirm the underlying evidence and record the date of that review. Keep customer workbooks and private answers out of public repositories and issue reports.
 
-The four sample spreadsheets and their fictional records are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). You can adapt and redistribute them. The CC0 dedication covers only the sample files and their contents. RowHarbor application code and branding are excluded.
+The four sample spreadsheets, two blank spreadsheets and their fictional records are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). You can adapt and redistribute them. The CC0 dedication covers only the sample files and their contents. RowHarbor application code and branding are excluded.
